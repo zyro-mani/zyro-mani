@@ -8,15 +8,15 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=zyro-mani&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge)
 
 <a href="https://www.linkedin.com/in/manikandansankar29/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="30" alt="LinkedIn"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" width="32" alt="LinkedIn"/>
 </a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://zyromani.vercel.app/">
-<img src="https://assets.vercel.com/image/upload/v1588805858/repositories/vercel/logo.png" width="30" alt="Vercel"/>
+<img src="https://img.icons8.com/ios-filled/50/FFFFFF/globe.png" width="32" alt="Portfolio"/>
 </a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://github.com/zyro-mani">
-<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="30" alt="GitHub"/>
+<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="32" alt="GitHub"/>
 </a>
 
 </div>
@@ -153,15 +153,15 @@ Flutter-based campus application with student, faculty, and admin workflows.
 <div align="center">
 
 <a href="https://www.linkedin.com/in/manikandansankar29/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="26" alt="LinkedIn"/> **LinkedIn**
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" width="36" alt="LinkedIn"/>
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://zyromani.vercel.app/">
-<img src="https://assets.vercel.com/image/upload/v1588805858/repositories/vercel/logo.png" width="26" alt="Vercel"/> **Portfolio**
+<img src="https://img.icons8.com/ios-filled/50/FFFFFF/globe.png" width="36" alt="Portfolio"/>
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/zyro-mani">
-<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="26" alt="GitHub"/> **GitHub**
+<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="36" alt="GitHub"/>
 </a>
 
 </div>
