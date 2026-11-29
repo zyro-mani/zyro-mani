@@ -3,6 +3,8 @@
 
 <img src="ui/header.svg" width="100%" alt="Manikandan developer banner"/>
 
+![Profile Views](https://komarev.com/ghpvc/?username=zyro-mani&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://zyromani.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manikandansankar29/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zyro-mani)
