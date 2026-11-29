@@ -86,6 +86,20 @@ Flutter campus application with student, faculty, and admin workflows.
 
 ---
 
+<div align="center">
+
+## 🐍 My GitHub Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zyro-mani/zyro-mani/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zyro-mani/zyro-mani/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/zyro-mani/zyro-mani/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
+</div>
+
+---
+
 <img src="ui/connect.svg" width="100%" alt="Connect"/>
 
 <div align="center">
