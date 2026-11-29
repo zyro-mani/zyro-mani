@@ -90,6 +90,28 @@ Flutter campus application with student, faculty, and admin workflows.
 
 <div align="center">
 
+## 📊 GitHub Statistics
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=zyro-mani&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zyro-mani&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## 📈 My GitHub Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=zyro-mani&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
+
+</div>
+
+---
+
+<div align="center">
+
 ## 🐍 My GitHub Contributions
 
 <picture>
