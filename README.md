@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img src="ui/header.svg" width="100%" alt="Manikandan developer banner"/>
+<img src="ui/header.svg" width="100%" alt="Manikandan Developer Banner"/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=CSBS+Student;Flutter+Developer;Python+%26+Java+Programmer;Privacy-First+AI+Enthusiast)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=zyro-mani&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge)
 
@@ -13,19 +15,20 @@
 
 ---
 
-<img src="ui/about.svg" width="100%" alt="About me"/>
+<img src="ui/about.svg" width="100%" alt="About Me"/>
 
 - 🎓 CSBS student interested in software development and practical problem-solving.
 - 💻 Interested in Flutter app development, web development, and privacy-focused AI.
+- 🔐 Exploring computer vision and privacy-first machine learning.
 - 🌱 Always learning and turning ideas into working projects.
 
 ---
 
-<img src="ui/stack.svg" width="100%" alt="Tech stack"/>
+<img src="ui/stack.svg" width="100%" alt="Tech Stack"/>
 
 <div align="center">
 
-**Languages**
+**Programming Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -59,18 +62,30 @@
 
 ### 🔐 Privacy-First Sign Translator
 
-Indian Sign Language alphabet recognition with privacy-first, on-device hand landmark processing.
+Indian Sign Language alphabet recognition using privacy-first, on-device hand landmark processing.
 
 **Tech Stack:** Python · MediaPipe · Random Forest
+
+**Highlights:**
+- Hand landmark detection
+- Machine learning classification
+- On-device prediction
+- Privacy-focused processing
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎓 Smart Campus
 
-Flutter campus application with student, faculty, and admin workflows.
+Flutter-based campus application with student, faculty, and admin workflows.
 
 **Tech Stack:** Flutter · Dart · Firebase · Cloud Firestore
+
+**Highlights:**
+- Role-based login
+- Attendance management
+- Timetable management
+- Student performance tracking
 
 [View Repository](https://github.com/zyro-mani/SMART_CAMPUS)
 
@@ -80,11 +95,12 @@ Flutter campus application with student, faculty, and admin workflows.
 
 ---
 
-<img src="ui/focus.svg" width="100%" alt="Current focus"/>
+<img src="ui/focus.svg" width="100%" alt="Current Focus"/>
 
 - 🚀 Building Flutter applications with Firebase.
 - 🤖 Exploring computer vision and privacy-first machine learning.
 - 🌐 Improving frontend and database development skills.
+- 🔐 Learning cybersecurity and secure application development.
 
 ---
 
@@ -92,7 +108,7 @@ Flutter campus application with student, faculty, and admin workflows.
 
 ## 📊 GitHub Statistics
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=zyro-mani&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=zyro-mani&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
 
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zyro-mani&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
@@ -102,9 +118,9 @@ Flutter campus application with student, faculty, and admin workflows.
 
 <div align="center">
 
-## 📈 My GitHub Activity
+## 🔥 Contribution Streak
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=zyro-mani&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
+<img src="https://streak-stats.demolab.com?user=zyro-mani&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%"/>
 
 </div>
 
@@ -112,7 +128,17 @@ Flutter campus application with student, faculty, and admin workflows.
 
 <div align="center">
 
-## 🐍 My GitHub Contributions
+## 📈 GitHub Activity Graph
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=zyro-mani&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🐍 My Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zyro-mani/zyro-mani/output/github-contribution-grid-snake-dark.svg">
@@ -124,20 +150,24 @@ Flutter campus application with student, faculty, and admin workflows.
 
 ---
 
-<img src="ui/connect.svg" width="100%" alt="Connect"/>
+<img src="ui/connect.svg" width="100%" alt="Connect With Me"/>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manikandan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manikandansankar29/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manikandan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manikandansankar29/)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-8B5CF6?style=flat-square&logo=vercel&logoColor=white)](https://zyromani.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://zyromani.vercel.app/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-zyro--mani-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zyro-mani)
+[![GitHub](https://img.shields.io/badge/GitHub-zyro--mani-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zyro-mani)
 
 </div>
 
 <div align="center">
 
 <img src="ui/footer.svg" width="100%" alt="Footer"/>
+
+**Thanks for visiting my profile!**
+
+⭐ Feel free to explore my repositories and connect with me.
 
 </div>
