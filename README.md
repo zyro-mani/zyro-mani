@@ -7,9 +7,17 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=zyro-mani&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://zyromani.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manikandansankar29/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zyro-mani)
+<a href="https://www.linkedin.com/in/manikandansankar29/">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="30" alt="LinkedIn"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://zyromani.vercel.app/">
+<img src="https://assets.vercel.com/image/upload/v1588805858/repositories/vercel/logo.png" width="30" alt="Vercel"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/zyro-mani">
+<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="30" alt="GitHub"/>
+</a>
 
 </div>
 
@@ -118,16 +126,6 @@ Flutter-based campus application with student, faculty, and admin workflows.
 
 <div align="center">
 
-## 🔥 Contribution Streak
-
-<img src="https://streak-stats.demolab.com?user=zyro-mani&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%"/>
-
-</div>
-
----
-
-<div align="center">
-
 ## 📈 GitHub Activity Graph
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=zyro-mani&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
@@ -141,9 +139,9 @@ Flutter-based campus application with student, faculty, and admin workflows.
 ## 🐍 My Contribution Snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zyro-mani/zyro-mani/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zyro-mani/zyro-mani/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/zyro-mani/zyro-mani/output/github-contribution-grid-snake.svg" width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zyro-mani/zyro-mani/output/github-contribution-grid-snake-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zyro-mani/zyro-mani/output/github-contribution-grid-snake.svg">
+<img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/zyro-mani/zyro-mani/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 
 </div>
@@ -154,11 +152,17 @@ Flutter-based campus application with student, faculty, and admin workflows.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manikandan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manikandansankar29/)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://zyromani.vercel.app/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-zyro--mani-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zyro-mani)
+<a href="https://www.linkedin.com/in/manikandansankar29/">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="26" alt="LinkedIn"/> **LinkedIn**
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://zyromani.vercel.app/">
+<img src="https://assets.vercel.com/image/upload/v1588805858/repositories/vercel/logo.png" width="26" alt="Vercel"/> **Portfolio**
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/zyro-mani">
+<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="26" alt="GitHub"/> **GitHub**
+</a>
 
 </div>
 
