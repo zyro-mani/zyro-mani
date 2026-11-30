@@ -3,7 +3,7 @@
 
 <img src="ui/header.svg" width="100%" alt="Manikandan Developer Banner"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=CSBS+Student;Flutter+Developer;Python+%26+Java+Programmer;AI+%26+Machine+Learning+Enthusiast)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=CSBS+Student;Flutter+Developer;Web+%26+App+Developer;Python+%26+Java+Programmer;AI+%26+Machine+Learning+Enthusiast)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=zyro-mani&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge)
 
