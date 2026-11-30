@@ -108,7 +108,7 @@ Flutter-based campus application with student, faculty, and admin workflows.
 - 🚀 Building Flutter applications with Firebase.
 - 🤖 Exploring computer vision and privacy-first machine learning.
 - 🌐 Improving frontend and database development skills.
-- 🔐 Learning cybersecurity and secure application development.
+
 
 ---
 
