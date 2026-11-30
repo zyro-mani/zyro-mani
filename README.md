@@ -3,7 +3,7 @@
 
 <img src="ui/header.svg" width="100%" alt="Manikandan Developer Banner"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=CSBS+Student;Flutter+Developer;Python+%26+Java+Programmer;Privacy-First+AI+Enthusiast)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=CSBS+Student;Flutter+Developer;Python+%26+Java+Programmer;AI+%26+Machine+Learning+Enthusiast)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=zyro-mani&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge)
 
@@ -26,8 +26,8 @@
 <img src="ui/about.svg" width="100%" alt="About Me"/>
 
 - 🎓 CSBS student interested in software development and practical problem-solving.
-- 💻 Interested in Flutter app development, web development, and privacy-focused AI.
-- 🔐 Exploring computer vision and privacy-first machine learning.
+- 💻 Interested in Flutter app development, web development, and AI-powered applications.
+- 🤖 Exploring machine learning, data analytics, and intelligent systems.
 - 🌱 Always learning and turning ideas into working projects.
 
 ---
@@ -38,25 +38,39 @@
 
 **Programming Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" alt="Python"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="48" alt="Java"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="48" alt="C"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="48" alt="Dart"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48" alt="JavaScript"/>
+
+<br/><br/>
 
 **Frontend & App Development**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![React Basic](https://img.shields.io/badge/React-Basic-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="48" alt="HTML5"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="48" alt="CSS3"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="48" alt="Flutter"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="48" alt="React"/>
+
+<br/><br/>
 
 **Database & Tools**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firestore](https://img.shields.io/badge/Firebase_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![pgAdmin](https://img.shields.io/badge/pgAdmin-Tool-326690?style=for-the-badge&logo=postgresql&logoColor=white)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="48" alt="MySQL"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="48" alt="PostgreSQL"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="48" alt="Firebase"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/selfhst/icons/png/pgadmin.png" width="48" alt="pgAdmin"/>
 
 </div>
 
@@ -68,28 +82,65 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🔐 Privacy-First Sign Translator
+### 🤖 Faculty AI Dashboard
 
-Indian Sign Language alphabet recognition using privacy-first, on-device hand landmark processing.
+AI-powered academic risk intelligence platform designed to analyze student performance and identify academic risks.
 
-**Tech Stack:** Python · MediaPipe · Random Forest
+**Tech Stack:** Next.js · Python · Machine Learning · SQL
 
 **Highlights:**
-- Hand landmark detection
-- Machine learning classification
-- On-device prediction
-- Privacy-focused processing
+- Student performance analytics
+- Attendance analytics
+- Academic backlog predictor
+- Integrated SQL query chatbot
+- Academic risk intelligence
 
 </td>
 <td width="50%" valign="top">
 
-### 🎓 Smart Campus
+### 🎨 Creative Portfolio
 
-Flutter-based campus application with student, faculty, and admin workflows.
+Personal developer portfolio showcasing interactive digital experiences with modern design and responsive storytelling.
+
+**Tech Stack:** React · TypeScript · Tailwind CSS · Motion
+
+**Highlights:**
+- Interactive digital experiences
+- Clean and modern design system
+- Responsive layouts
+- Scroll-based storytelling
+- Animated user interface
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### ❤️ Heart Disease Prediction
+
+Machine learning model for predicting heart disease using patient health indicators.
+
+**Tech Stack:** Python · Pandas · Scikit-learn
+
+**Highlights:**
+- Patient health data analysis
+- Data preprocessing
+- Machine learning model training
+- Prediction and evaluation
+- Data visualization
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 Smart Campus App
+
+Mobile and web campus intelligence system built to coordinate student analytics, system updates, and academic workflows.
 
 **Tech Stack:** Flutter · Dart · Firebase · Cloud Firestore
 
 **Highlights:**
+- Student, faculty, and admin workflows
 - Role-based login
 - Attendance management
 - Timetable management
@@ -106,9 +157,9 @@ Flutter-based campus application with student, faculty, and admin workflows.
 <img src="ui/focus.svg" width="100%" alt="Current Focus"/>
 
 - 🚀 Building Flutter applications with Firebase.
-- 🤖 Exploring computer vision and privacy-first machine learning.
-- 🌐 Improving frontend and database development skills.
-
+- 🤖 Exploring machine learning and AI-powered applications.
+- 📊 Improving data analytics and database development skills.
+- 🌐 Developing modern and responsive web experiences.
 
 ---
 
