@@ -165,18 +165,6 @@ Mobile and web campus intelligence system built to coordinate student analytics,
 
 <div align="center">
 
-## 📊 GitHub Statistics
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=zyro-mani&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zyro-mani&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
-</div>
-
----
-
-<div align="center">
-
 ## 📈 GitHub Activity Graph
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=zyro-mani&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
